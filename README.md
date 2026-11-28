@@ -1,8 +1,8 @@
 <h1 align="center">☕ Codepresso: building digital things that work</h1>
 
-<p align="center"><b>Serious code. Playful possibilities.</b></p>
+<p align="center"><b>Built with curiosity. Shipped with care.</b></p>
 
-I build things that look simple on the surface but have a lot going on behind the scenes. I bring clean front-end architecture, scalable back-end logic, and a problem-solving mindset to the table.
+I build things that look simple on the surface but have a lot going on behind the scenes. I bring clean front-end architecture, scalable back-end logic, and a problem-solving mindset to the table. Clean front ends, back ends that scale, and a habit of asking "what breaks next?"
 
 - **Full-stack feels like home.** From the interface people see to the APIs, business logic and databases behind it.
 - **Small details aren't always small.** I've worked on government service platforms and education systems, where a simple screen hides permissions, reporting, integrations and workflows people rely on every day.
