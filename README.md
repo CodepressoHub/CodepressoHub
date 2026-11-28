@@ -2,7 +2,14 @@
 
 <p align="center"><b>Serious code. Playful possibilities.</b></p>
 
-I build AI-powered applications, SaaS prototypes, and modern web experiences with **Next.js, React, Docker, Flutter, OpenAI tools and Laravel**. I start from the user's problem, keep the stack dependable, and shape interfaces so people can still understand the product after the demo.
+I build things that look simple on the surface but have a lot going on behind the scenes.
+
+- **Full-stack feels like home.** From the interface people see to the APIs, business logic and databases behind it.
+- **Small details aren't always small.** I've worked on government service platforms and education systems, where a simple screen hides permissions, reporting, integrations and workflows people rely on every day.
+- **Simple doesn't mean easy.** Not every app needs microservices. Not every problem needs another dependency.
+- **Apparently, work wasn't enough.** CodepressoHub is where I experiment after hours: asal explores AI document intelligence, klass explores AI-assisted customer interactions.
+
+📍 Based in Malaysia · Open to remote **Full Stack** and **Product Engineer** roles (permanent or long-term contract)
 
 🌐 **Portfolio:** [codepressohub.vercel.app](https://codepressohub.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/beezcode/) · ✉️ [catupat13@gmail.com](mailto:catupat13@gmail.com)
 
@@ -32,9 +39,9 @@ I build AI-powered applications, SaaS prototypes, and modern web experiences wit
 
 ## 🧰 Stack
 
-**Core (most used first):** Next.js · React · Docker · Flutter · OpenAI tools · Laravel
+**Core (most used first):** Next.js · React · TypeScript · Docker · Flutter · OpenAI tools · Laravel
 
-**Frontend & mobile:** TypeScript · Vite · Tailwind CSS · PWA
+**Frontend & mobile:** JavaScript · Vite · Tailwind CSS · PWA
 
 **Backend & data:** PHP · Express · Prisma · tRPC · Postgres · MySQL
 
@@ -45,7 +52,6 @@ I build AI-powered applications, SaaS prototypes, and modern web experiences wit
 - Building the **klass** MVP
 - Improving **asal**
 - Preparing for **AWS AI Practitioner**
-- Open to **remote software engineering** opportunities
 
 ---
 
