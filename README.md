@@ -47,6 +47,15 @@ I build things that look simple on the surface but have a lot going on behind th
 
 **AI:** Claude API · Gemini API · RAG · OCR · document retrieval
 
+## 📊 Activity
+
+<p align="center">
+  <img src="https://github.com/CodepressoHub/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub stats overview" height="180">
+  <img src="https://github.com/CodepressoHub/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="Most used languages" height="180">
+  <img src="https://github.com/CodepressoHub/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub stats overview" height="180">
+  <img src="https://github.com/CodepressoHub/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="Most used languages" height="180">
+</p>
+
 ## 🎯 Now
 
 - Building the **klass** MVP
