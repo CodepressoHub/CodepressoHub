@@ -9,7 +9,7 @@ I build things that look simple on the surface but have a lot going on behind th
 - **Simple doesn't mean easy.** Not every app needs microservices. Not every problem needs another dependency.
 - **Apparently, work wasn't enough.** CodepressoHub is where I experiment after hours: asal explores AI document intelligence, klass explores AI-assisted customer interactions.
 
-📍 Based in Malaysia · Open to remote **Full Stack** and **Product Engineer** roles (permanent or long-term contract)
+📍 Based in Malaysia · Open to **remote Full Stack** and Product Engineer roles (permanent or long-term contract)
 
 🌐 **Portfolio:** [codepressohub.vercel.app](https://codepressohub.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/beezcode/) · ✉️ [catupat13@gmail.com](mailto:catupat13@gmail.com)
 
