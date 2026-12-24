@@ -30,7 +30,7 @@ I build things that look simple on the surface but have a lot going on behind th
 |---|---|---|---|
 | **asal**: AI document assistant | A retrieval-first assistant that searches an organisation's policies, SOPs and circulars and turns them into usable answers. Handles document upload, extraction and search, and falls back to local retrieval when needed. | Laravel · React · MySQL · Docker · OpenAI | [Demo](https://asal-five.vercel.app/) |
 | **klass**: AI receptionist | Handles repeated customer questions, with automated replies outside business hours and a mobile-first support flow. | Next.js · TypeScript · Postgres · Claude API | [Demo](https://klass-l6ol.vercel.app/) |
-| **salur**: relief coordination with proof of arrival | A six-step flow from community report to independently verified delivery, across 42 screens for coordinators, volunteers, partners and donors. Available in English and Bahasa Melayu. *All data is fictional.* | Next.js · TypeScript · tRPC | [Demo](https://salur-two.vercel.app/) |
+| **salur**: relief coordination with proof of arrival | A six-step flow from community report to independently verified delivery, across 42 screens for coordinators, volunteers, partners and donors. Available in English and Bahasa Melayu. *All data is fictional.* | Next.js · TypeScript | [Demo](https://salur-two.vercel.app/) |
 | **godash**: developer work dashboard | Tickets, a work-session timer, PRs, daily logs and shareable progress reports, with Plane and GitLab sync. Also includes Malaysian public-data tools. | React · Express · Prisma · Postgres · Docker | [App](https://godash-ten.vercel.app/dashboard) · [Tutorial](https://godash-ten.vercel.app/tutorial/en/) |
 
 <details>
@@ -52,15 +52,9 @@ I build things that look simple on the surface but have a lot going on behind th
 
 **Frontend & mobile:** JavaScript · Vite · Tailwind CSS · PWA
 
-**Backend & data:** PHP · Express · Prisma · tRPC · Postgres · MySQL
+**Backend & data:** PHP · Express · Prisma · Postgres · MySQL
 
 **AI:** Claude API · Gemini API · RAG · OCR · document retrieval
-
-## 🎯 Now
-
-- Building the **klass** MVP
-- Improving **asal**
-- Preparing for **AWS AI Practitioner**
 
 ---
 
