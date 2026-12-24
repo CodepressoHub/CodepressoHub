@@ -2,12 +2,20 @@
   <img src="assets/banner.svg" alt="CodepressoHub: Full Stack and Product Engineer. Based in Malaysia, open to remote roles. codepressohub.vercel.app" width="100%">
 </a>
 
+<details>
+<summary><b>📊 Languages used</b></summary>
+<br>
+
 <p align="center">
   <img src="https://github.com/CodepressoHub/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="Most used languages">
   <img src="https://github.com/CodepressoHub/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="Most used languages">
 </p>
 
-## 🚀 Featured projects
+</details>
+
+<details>
+<summary><b>🚀 Featured projects</b></summary>
+<br>
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
@@ -16,8 +24,7 @@
 | **salur**: relief coordination with proof of arrival | A six-step flow from community report to independently verified delivery, across 42 screens for coordinators, volunteers, partners and donors. Available in English and Bahasa Melayu. *All data is fictional.* | Next.js · TypeScript | [Demo](https://salur-two.vercel.app/) |
 | **godash**: developer work dashboard | Tickets, a work-session timer, PRs, daily logs and shareable progress reports, with Plane and GitLab sync. Also includes Malaysian public-data tools. | React · Express · Prisma · Postgres · Docker | [App](https://godash-ten.vercel.app/dashboard) · [Tutorial](https://godash-ten.vercel.app/tutorial/en/) |
 
-<details>
-<summary><b>More projects</b></summary>
+**More projects**
 
 - **neesa**: a private, local-first cycle and wellness tracker (PWA, no accounts). [Demo](https://nisa-gold.vercel.app/)
 - **jengjeng**: a PIN-gated playground of seven mini apps (quiz, voting, drawing, flashcards, voice arcade, puzzles, maze). [App](https://jengjeng.vercel.app/)

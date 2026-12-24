@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <rect width="1200" height="360" rx="20" fill="#1f1611"/>
-  <g stroke="#e8a15a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="1200" height="360" rx="20" fill="#0a0a0a"/>
+  <g stroke="#a3e635" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M920 150h140v60a70 70 0 0 1-140 0z"/>
     <path d="M1060 165h18a30 30 0 0 1 0 60h-22"/>
     <path d="M895 302h190"/>
     <path d="M955 122q-16-20 0-38t0-38M1010 122q-16-20 0-38t0-38"/>
   </g>
-  <text x="80" y="135" font-size="76" font-weight="700" fill="#fff6ec">CodepressoHub</text>
-  <text x="80" y="195" font-size="34" fill="#f0c9a0">Full Stack &amp; Product Engineer</text>
-  <text x="80" y="245" font-size="26" fill="#cbb6a4">Based in Malaysia · Open to remote roles</text>
-  <text x="80" y="305" font-size="26" font-weight="600" fill="#e8a15a">codepressohub.vercel.app →</text>
+  <text x="80" y="135" font-size="76" font-weight="700" fill="#ffffff">CodepressoHub</text>
+  <text x="80" y="195" font-size="34" fill="#a3e635">Full Stack &amp; Product Engineer</text>
+  <text x="80" y="245" font-size="26" fill="#c9c9c9">Based in Malaysia · Open to remote roles</text>
+  <text x="80" y="305" font-size="26" font-weight="600" fill="#a3e635">codepressohub.vercel.app →</text>
 </svg>
