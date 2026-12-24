@@ -7,7 +7,8 @@
     <path d="M955 122q-16-20 0-38t0-38M1010 122q-16-20 0-38t0-38"/>
   </g>
   <text x="80" y="135" font-size="76" font-weight="700" fill="#ffffff">CodepressoHub</text>
-  <text x="80" y="195" font-size="34" fill="#a3e635">Full Stack &amp; Product Engineer</text>
-  <text x="80" y="245" font-size="26" fill="#c9c9c9">Based in Malaysia · Open to remote roles</text>
-  <text x="80" y="305" font-size="26" font-weight="600" fill="#a3e635">codepressohub.vercel.app →</text>
+  <text x="80" y="195" font-size="34" fill="#a3e635">Building digital things that work</text>
+  <text x="80" y="240" font-size="26" font-style="italic" fill="#ffffff">Built with curiosity. Shipped with care.</text>
+  <text x="80" y="285" font-size="24" fill="#c9c9c9">Based in Malaysia · Open to remote roles</text>
+  <text x="80" y="330" font-size="26" font-weight="600" fill="#a3e635">codepressohub.vercel.app →</text>
 </svg>

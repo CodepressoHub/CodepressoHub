@@ -1,5 +1,5 @@
 <a href="https://codepressohub.vercel.app/">
-  <img src="assets/banner-lime.svg" alt="CodepressoHub: Full Stack and Product Engineer. Based in Malaysia, open to remote roles. codepressohub.vercel.app" width="100%">
+  <img src="assets/banner-tagline.svg" alt="CodepressoHub: Building digital things that work. Built with curiosity, shipped with care. Based in Malaysia, open to remote roles. codepressohub.vercel.app" width="100%">
 </a>
 
 <details>
